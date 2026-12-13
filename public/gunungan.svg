@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 88" xmlns="http://www.w3.org/2000/svg">
+ <g fill="#ffd278">
+ <path d="M32 0C28 20 3 31 3 52Q3 69 29 79L32 88L35 79Q61 69 61 52C61 31 36 20 32 0ZM32 9C36 22 58 37 58 52Q58 67 32 77Q6 67 6 52C6 37 28 22 32 9Z" fill-rule="evenodd"/>
+ <path d="M32 14 Q25 29 32 38Q40 29 32 14M32 39L32 73" stroke="#ffd278" stroke-width="2"/>
+ <g id="wing">
+ <path d="M30 74 Q6 64 10 45 Q10 56 24 58 Q8 51 16 40Q24 28 25 27 Q19 40 30 42 L30 49 Q19 36 17 45 Q17 52 30 54L30 59 Q23 64 17 58 Q21 66 30 65Z"/>
+ <path d="M29 34Q24 20 29 19L27 25Z M20 38Q22 27 28 29Q26 36 20 38"/>
+ <circle cx="24" cy="49" r="2.2"/><circle cx="25" cy="69" r="1.45"/>
+ </g>
+ <use href="#wing" transform="translate(64 0) scale(-1 1)"/>
+ </g>
+</svg>
